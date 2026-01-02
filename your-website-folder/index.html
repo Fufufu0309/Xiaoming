@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html data-framework="react" data-version="2">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>小明</title>
+  <!-- 删除危险的 base 标签 -->
+  <!-- <base href="."> -->
+
+  <!-- 修复1: material-icons.css 路径 (绝对路径) -->
+  <link href="/gw.alipayobjects.com/render/p/yuyan/180023180003946312/material-icons.css" rel="stylesheet">
+
+  <script>window.injectInfo = { env: "PROD" };</script>
+  <!-- 修复2: publicPath 指向本地绝对路径 -->
+  <script>window.publicPath = "/gw.alipayobjects.com/render/p/yuyan/180023180066514490/";</script>
+
+  <!-- 修复3: base.js 路径 (绝对路径) -->
+  <script defer src="/gw.alipayobjects.com/render/p/yuyan/180023180066514490/assets/base.js"></script>
+
+  <!-- 修复4: 动态资源路径 (自动继承 publicPath) -->
+  <script type="module" crossorigin src="/gw.alipayobjects.com/render/p/yuyan/180023180066514490/assets/index-CoZT1Zca.js"></script>
+  <link rel="stylesheet" crossorigin href="/gw.alipayobjects.com/render/p/yuyan/180023180066514490/assets/index-BdD2Mxix.css">
+
+  <script>
+    window.artifactId = "flashapp-c1ea192a1b0d4a11";
+    window.artifactVersion = "2";
+    window.trace_id = "21a5026317673547761474471e1429";
+  </script>
+
+  <!-- ⚠️ 重要: 本地测试时删除 CSP 策略 (否则会阻止本地资源) -->
+  <!--
+  <meta http-equiv="Content-Security-Policy" content="...">
+  -->
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
